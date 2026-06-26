@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHG Global Website — Deployment & CMS Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Georgia&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1b263b;
+      --accent: #e0a22c;
+      --bg: #f8f9fa;
+      --text: #212529;
+      --muted: #6c757d;
+      --border: #dee2e6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.7;
+    }
+    .cover {
+      background: var(--primary);
+      color: white;
+      padding: 80px 40px;
+      text-align: center;
+    }
+    .cover h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.5rem;
+      margin: 0 0 16px;
+    }
+    .cover p {
+      font-size: 1.15rem;
+      color: rgba(255,255,255,0.85);
+      margin: 0;
+    }
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 48px 24px;
+      background: white;
+    }
+    h2 {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--primary);
+      font-size: 1.6rem;
+      margin-top: 48px;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 8px;
+    }
+    h3 {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--primary);
+      font-size: 1.2rem;
+      margin-top: 32px;
+    }
+    p { margin: 16px 0; }
+    ul, ol { padding-left: 24px; margin: 16px 0; }
+    li { margin-bottom: 8px; }
+    code {
+      background: #f1f3f5;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+      font-size: 0.9em;
+    }
+    pre {
+      background: #1b263b;
+      color: #f8f9fa;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-family: Consolas, monospace;
+      font-size: 0.9em;
+      line-height: 1.5;
+    }
+    .note {
+      background: #fff8e1;
+      border-left: 4px solid var(--accent);
+      padding: 16px;
+      margin: 24px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .note strong { color: var(--primary); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 24px 0;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 12px;
+      text-align: left;
+    }
+    th {
+      background: var(--primary);
+      color: white;
+      font-family: 'Montserrat', sans-serif;
+    }
+    a { color: #415a77; }
+    .toc {
+      background: #f8f9fa;
+      padding: 24px;
+      border-radius: 8px;
+      margin-bottom: 48px;
+    }
+    .toc h2 { margin-top: 0; border: none; }
+    .toc ul { list-style: none; padding-left: 0; }
+    .toc li { margin-bottom: 6px; }
+    .toc a { text-decoration: none; }
+    .toc a:hover { text-decoration: underline; }
+    .page-break { page-break-before: always; }
+    @media print {
+      .cover { padding: 60px 40px; }
+      .toc { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="cover">
+    <h1>CHG Global Website</h1>
+    <p>Deployment & Content Management Guide</p>
+  </div>
+
+  <div class="container">
+    <div class="toc">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#overview">1. Overview</a></li>
+        <li><a href="#stack">2. What You Are Deploying</a></li>
+        <li><a href="#prereqs">3. Prerequisites</a></li>
+        <li><a href="#github">4. Step 1 — Push Code to GitHub</a></li>
+        <li><a href="#netlify">5. Step 2 — Deploy to Netlify</a></li>
+        <li><a href="#identity">6. Step 3 — Enable Netlify Identity</a></li>
+        <li><a href="#gateway">7. Step 4 — Enable Git Gateway</a></li>
+        <li><a href="#admin">8. Step 5 — Access the Admin Panel</a></li>
+        <li><a href="#editing">9. Editing Content & Images</a></li>
+        <li><a href="#custom-domain">10. Custom Domain & SSL</a></li>
+        <li><a href="#seo">11. SEO, Analytics & Forms</a></li>
+        <li><a href="#maintenance">12. Maintenance & Troubleshooting</a></li>
+      </ul>
+    </div>
+
+    <h2 id="overview">1. Overview</h2>
+    <p>This guide walks you through taking the CHG Global corporate website from the local prototype to a live, admin-editable website. By the end, you will have:</p>
+    <ul>
+      <li>A public website at a custom or Netlify-assigned domain.</li>
+      <li>A password-protected admin panel at <code>/admin/</code>.</li>
+      <li>The ability for authorized staff to edit text, images, stats, brands, and spotlight articles without touching code.</li>
+    </ul>
+
+    <h2 id="stack">2. What You Are Deploying</h2>
+    <table>
+      <tr><th>Component</th><th>Purpose</th></tr>
+      <tr><td>Static HTML/CSS/JS files</td><td>The public-facing website pages.</td></tr>
+      <tr><td><code>content.json</code></td><td>Central file holding editable text, stats, brands, contact info, and image URLs.</td></tr>
+      <tr><td><code>admin/config.yml</code></td><td>Decap CMS configuration defining which fields are editable.</td></tr>
+      <tr><td>Netlify</td><td>Hosting, continuous deployment, and SSL.</td></tr>
+      <tr><td>Netlify Identity</td><td>User accounts and login for the admin panel.</td></tr>
+      <tr><td>Git Gateway</td><td>Secure bridge between Decap CMS and your GitHub repository.</td></tr>
+    </table>
+
+    <h2 id="prereqs">3. Prerequisites</h2>
+    <ul>
+      <li>A <a href="https://github.com">GitHub</a> account.</li>
+      <li>A <a href="https://netlify.com">Netlify</a> account (free tier is sufficient).</li>
+      <li>The website files from this project folder.</li>
+      <li>Optional: a custom domain (e.g., <code>chgglobal.com.ph</code>).</li>
+    </ul>
+
+    <h2 id="github">4. Step 1 — Push Code to GitHub</h2>
+    <ol>
+      <li>Log in to GitHub and create a new repository named <code>chg-global-website</code> (set it to <strong>Public</strong> or <strong>Private</strong>).</li>
+      <li>Open a terminal in the folder that contains <code>index.html</code>, <code>styles.css</code>, <code>main.js</code>, <code>content.json</code>, and the <code>admin/</code> folder.</li>
+      <li>Run the following commands:</li>
+    </ol>
+    <pre>git init
+git add .
+git commit -m "Initial CHG Global website"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/chg-global-website.git
+git push -u origin main</pre>
+
+    <div class="note">
+      <strong>Tip:</strong> Replace <code>YOUR_USERNAME</code> with your actual GitHub username or organization name.
+    </div>
+
+    <h2 id="netlify">5. Step 2 — Deploy to Netlify</h2>
+    <ol>
+      <li>Log in to <a href="https://app.netlify.com">Netlify</a>.</li>
+      <li>Click <strong>Add new site</strong> → <strong>Import an existing project</strong>.</li>
+      <li>Select <strong>GitHub</strong> and authorize Netlify.</li>
+      <li>Choose the <code>chg-global-website</code> repository.</li>
+      <li>Use these build settings:
+        <ul>
+          <li><strong>Build command:</strong> leave blank (static site).</li>
+          <li><strong>Publish directory:</strong> <code>/</code> (root).</li>
+        </ul>
+      </li>
+      <li>Click <strong>Deploy site</strong>.</li>
+    </ol>
+    <p>Netlify will give you a temporary URL such as <code>https://charming-croissant-123456.netlify.app</code>. The live site will be visible there within a minute or two.</p>
+
+    <h2 id="identity">6. Step 3 — Enable Netlify Identity</h2>
+    <ol>
+      <li>In your Netlify site dashboard, go to <strong>Site configuration</strong> → <strong>Identity</strong>.</li>
+      <li>Click <strong>Enable Identity</strong>.</li>
+      <li>Under <strong>Registration preferences</strong>, choose <strong>Invite only</strong> (recommended for an admin-only CMS).</li>
+      <li>Under <strong>External providers</strong>, you may leave GitHub enabled or disable it and use email/password only.</li>
+      <li>Click <strong>Services</strong> → <strong>Git Gateway</strong> → <strong>Enable Git Gateway</strong>. This creates a service user in your GitHub repo.</li>
+    </ol>
+
+    <h2 id="gateway">7. Step 4 — Enable Git Gateway</h2>
+    <ol>
+      <li>Still in <strong>Site configuration</strong> → <strong>Identity</strong> → <strong>Services</strong>, click <strong>Enable Git Gateway</strong>.</li>
+      <li>If prompted, authorize Netlify to access your GitHub repository.</li>
+      <li>Netlify will automatically create a pull-request user for the CMS.</li>
+    </ol>
+    <div class="note">
+      <strong>Important:</strong> Git Gateway is what allows the CMS to save changes back to GitHub without giving every user direct repository access.
+    </div>
+
+    <h2 id="admin">8. Step 5 — Access the Admin Panel</h2>
+    <ol>
+      <li>Visit <code>https://YOUR_SITE.netlify.app/admin/</code>.</li>
+      <li>Click <strong>Login with Netlify Identity</strong>.</li>
+      <li>If you have not been invited, go to Netlify dashboard → <strong>Identity</strong> → <strong>Invite users</strong> and invite yourself first.</li>
+      <li>Check your email, set a password, then return to <code>/admin/</code> and log in.</li>
+    </ol>
+
+    <h2 id="editing">9. Editing Content & Images</h2>
+    <h3>9.1 What is editable</h3>
+    <p>Through the admin panel you can edit almost every image and text on the site:</p>
+    <ul>
+      <li>Site name, tagline, description, and logo.</li>
+      <li>Navigation links.</li>
+      <li>Homepage hero text, buttons, background image, vision section, stats, brand bar, spotlight articles, and newsletter.</li>
+      <li>Our Company page header, story, values, and business section.</li>
+      <li>Our Brands page header, partner section, and brand grid.</li>
+      <li>World Balance brand subpage hero, about section, featured products, and newsletter.</li>
+      <li>Careers page header, why-join section, job openings, and benefits.</li>
+      <li>Contact page header, contact details, form labels, and store locator section.</li>
+      <li>Footer description, copyright, and social media links.</li>
+    </ul>
+
+    <h3>9.2 Editing a field</h3>
+    <ol>
+      <li>In the CMS, click <strong>Site Settings</strong>.</li>
+      <li>Expand the section you want to change (e.g., <strong>Homepage Hero</strong>).</li>
+      <li>Change the text or upload a new image.</li>
+      <li>Click <strong>Save</strong>. The CMS will create a commit in GitHub.</li>
+      <li>If you enabled editorial workflow, set the status to <strong>In Review</strong> or <strong>Ready</strong>, then click <strong>Publish</strong>.</li>
+    </ol>
+
+    <h3>9.3 Publishing workflow</h3>
+    <p>Decap CMS uses a Git-based workflow. Every save creates a commit. When you publish, Netlify automatically rebuilds and redeploys the site (for static HTML, this happens in seconds).</p>
+
+    <h3>9.4 Replacing the logo</h3>
+    <ol>
+      <li>In the CMS, go to <strong>Site Settings</strong> → <strong>Site Name / Logo</strong>.</li>
+      <li>Upload your new logo. The CMS will save it to <code>images/uploads/</code>.</li>
+      <li>The header and footer logo will update automatically because they load from <code>content.json</code>.</li>
+    </ol>
+
+    <h2 id="custom-domain">10. Custom Domain & SSL</h2>
+    <ol>
+      <li>In Netlify, go to <strong>Domain management</strong> → <strong>Custom domains</strong> → <strong>Add custom domain</strong>.</li>
+      <li>Enter your domain (e.g., <code>chgglobal.com.ph</code>) and verify ownership.</li>
+      <li>Update your domain registrar's DNS records as instructed by Netlify (usually CNAME for <code>www</code> or ANAME/ALIAS for apex).</li>
+      <li>Netlify will automatically provision an SSL certificate via Let's Encrypt.</li>
+    </ol>
+
+    <h2 id="seo">11. SEO, Analytics & Forms</h2>
+    <h3>11.1 SEO</h3>
+    <p>Each HTML page already contains <code>&lt;meta name="description"&gt;</code> and Open Graph / Twitter Card meta tags are recommended next steps. Edit them directly in the HTML files or extend the CMS config to manage them.</p>
+
+    <h3>11.2 Analytics</h3>
+    <p>Add your tracking code (Google Analytics, Meta Pixel, etc.) to <code>main.js</code> or directly before the closing <code>&lt;/head&gt;</code> tag in each HTML file.</p>
+
+    <h3>11.3 Contact & newsletter forms</h3>
+    <p>The current forms show confirmation alerts. To make them functional, connect them to a form backend such as:</p>
+    <ul>
+      <li>Netlify Forms (add <code>data-netlify="true"</code> to the <code>&lt;form&gt;</code> tag).</li>
+      <li>Formspree, Getform, or a custom API endpoint.</li>
+    </ul>
+
+    <h2 id="maintenance">12. Maintenance & Troubleshooting</h2>
+    <h3>12.1 Updating the website design</h3>
+    <p>For design or layout changes, edit <code>styles.css</code> or the HTML files, commit to GitHub, and Netlify will redeploy automatically.</p>
+
+    <h3>12.2 Adding a new page</h3>
+    <ol>
+      <li>Create a new <code>.html</code> file in the repository root.</li>
+      <li>Copy the header, footer, and stylesheet links from an existing page.</li>
+      <li>Add the new page to the navigation in every HTML file.</li>
+      <li>If the page needs CMS-editable content, add fields to <code>content.json</code> and register them in <code>admin/config.yml</code>.</li>
+    </ol>
+
+    <h3>12.3 Common issues</h3>
+    <table>
+      <tr><th>Issue</th><th>Solution</th></tr>
+      <tr><td>/admin/ shows a blank page</td><td>Ensure Netlify Identity and Git Gateway are enabled.</td></tr>
+      <tr><td>Login fails</td><td>Confirm the user is invited and has accepted the invitation.</td></tr>
+      <tr><td>Changes don't appear on the site</td><td>Check the GitHub commit history and Netlify deploy log.</td></tr>
+      <tr><td>Images don't upload</td><td>Verify the media folder path in <code>admin/config.yml</code>.</td></tr>
+      <tr><td>Site looks wrong on mobile</td><td>Check <code>styles.css</code> media queries; test in browser dev tools.</td></tr>
+    </table>
+
+    <h3>12.4 Next steps after launch</h3>
+    <ul>
+      <li>Replace all Unsplash placeholder images with real CHG / brand photography.</li>
+      <li>Wire the contact and newsletter forms to a backend.</li>
+      <li>Add Google Analytics and Search Console verification.</li>
+      <li>Set up a custom email address using your domain provider.</li>
+      <li>Schedule regular content reviews via the CMS editorial workflow.</li>
+    </ul>
+
+    <div class="note">
+      <strong>Need help?</strong> If you get stuck on any step, the fastest path is usually to check the Netlify deploy log (Site → Deploys) and the browser console when visiting <code>/admin/</code>.
+    </div>
+  </div>
+</body>
+</html>

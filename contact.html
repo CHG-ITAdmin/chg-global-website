@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact CHG Global Inc. Visit our head office or send us a message.">
+  <meta name="theme-color" content="#1b263b">
+  <title>Contact Us | CHG Global Inc.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect fill='%231b263b' width='180' height='180' rx='36'/%3E%3Ctext x='90' y='115' font-family='Arial' font-size='60' font-weight='bold' text-anchor='middle' fill='%23e0a22c'%3ECHG%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="CHG Global Inc.">
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="our-company.html" class="nav-link">Our Company</a>
+        <a href="our-brands.html" class="nav-link">Our Brands</a>
+        <a href="careers.html" class="nav-link">Careers</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="page-header-overlay"></div>
+      <div class="container">
+        <div class="page-header-content">
+          <span class="hero-label" data-content="contact.pageLabel">Contact Us</span>
+          <h1 class="page-header-title" data-content="contact.pageTitle">Get in touch with us.</h1>
+          <p class="page-header-text" data-content="contact.pageSubtitle">We'd love to hear from you. Reach out for partnerships, media inquiries, customer support, or career opportunities.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3 data-content="contact.companyName">CHG Global Inc. Head Office</h3>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">@</div>
+              <div class="contact-detail-text">
+                <h4>Address</h4>
+                <p data-contact="contact-address">19 V. Mapa St., Caloocan City, Philippines</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">P</div>
+              <div class="contact-detail-text">
+                <h4>Phone</h4>
+                <p data-contact="contact-phone">(02) 363 1990</p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">E</div>
+              <div class="contact-detail-text">
+                <h4>Email</h4>
+                <p><a href="mailto:info@chgglobal.com.ph" data-contact="contact-email" style="color: var(--primary-light);">info@chgglobal.com.ph</a></p>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-detail-icon">T</div>
+              <div class="contact-detail-text">
+                <h4>Office Hours</h4>
+                <p data-contact="contact-hours">Mon - Fri, 9:00 AM - 5:00 PM</p>
+              </div>
+            </div>
+            <div style="margin-top: 32px;">
+              <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 16px; color: var(--primary);">Follow Us</h4>
+              <div class="socials" style="justify-content: flex-start;">
+                <a href="#" aria-label="Facebook" style="background: var(--bg-alt); color: var(--primary);">FB</a>
+                <a href="#" aria-label="Instagram" style="background: var(--bg-alt); color: var(--primary);">IG</a>
+                <a href="#" aria-label="LinkedIn" style="background: var(--bg-alt); color: var(--primary);">LI</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form reveal">
+            <h3 style="font-size: 1.35rem; color: var(--primary); margin-bottom: 8px;" data-content="contact.formTitle">Send us a message</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 24px;" data-content="contact.formSubtitle">Fill out the form below and we'll get back to you as soon as possible.</p>
+            <form aria-label="Contact form">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="How can we help?" required>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Tell us more..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-label" data-content="contact.storeLocatorLabel">Find a Store</span>
+          <h2 class="section-title" data-content="contact.storeLocatorTitle">Visit us nationwide</h2>
+          <p class="section-subtitle" data-content="contact.storeLocatorSubtitle">With over 200 stores across the Philippines, there's a CHG Global brand near you.</p>
+        </div>
+        <div class="company-story">
+          <div class="reveal">
+            <img src="https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=900&q=80" alt="CHG Global retail store" data-content="contact.storeLocatorImage">
+          </div>
+          <div class="reveal">
+            <h3 style="font-size: 1.5rem; color: var(--primary); margin-bottom: 16px;" data-content="contact.storeLocatorInfoTitle">Store locator coming soon</h3>
+            <p style="color: var(--text-muted);" data-content="contact.storeLocatorInfoBody">We are integrating a store locator tool that will let you find the nearest World Balance, Easy Soft, East Rock, and Popcorn General Store locations.</p>
+            <p style="color: var(--text-muted);" data-content="contact.storeLocatorInfoBody2">In the meantime, contact our customer support team or follow your favorite brand on social media for store updates.</p>
+            <a href="mailto:info@chgglobal.com.ph" class="btn btn-primary" style="margin-top: 24px;" data-content="contact.storeLocatorCta">Email Customer Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="CHG Global Inc.">
+          </a>
+          <p>CHG Global Inc. is a diversified company dedicated to making people, products, and lives better through trusted brands and thoughtful retail experiences.</p>
+        </div>
+        <div>
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="our-company.html">Our Company</a></li>
+            <li><a href="our-brands.html">Our Brands</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Support</h4>
+          <ul class="footer-links">
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Store Locator</a></li>
+            <li><a href="#">Shipping & Delivery</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Follow Us</h4>
+          <div class="socials">
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">LI</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CHG Global Inc. All rights reserved.</p>
+        <p><a href="#" style="color: rgba(255,255,255,0.75);">Privacy Policy</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

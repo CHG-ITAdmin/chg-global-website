@@ -1,0 +1,236 @@
+backend:
+  name: git-gateway
+  branch: main
+  repo: your-github-org/chg-global-website
+
+publish_mode: editorial_workflow
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "site"
+    label: "Site Settings"
+    files:
+      - file: "content.json"
+        label: "Site Settings"
+        name: "site_settings"
+        fields:
+          - label: "Site"
+            name: "site"
+            widget: "object"
+            fields:
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Tagline", name: "tagline", widget: "string" }
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Logo", name: "logo", widget: "image" }
+              - { label: "Theme Color", name: "themeColor", widget: "string" }
+              - { label: "Accent Color", name: "accentColor", widget: "string" }
+
+          - label: "Navigation"
+            name: "navigation"
+            widget: "list"
+            fields:
+              - { label: "Label", name: "label", widget: "string" }
+              - { label: "URL", name: "url", widget: "string" }
+
+          - label: "Footer"
+            name: "footer"
+            widget: "object"
+            fields:
+              - { label: "Description", name: "description", widget: "text" }
+              - { label: "Copyright", name: "copyright", widget: "string" }
+
+          - label: "Social Media"
+            name: "social"
+            widget: "list"
+            fields:
+              - { label: "Platform", name: "name", widget: "string" }
+              - { label: "URL", name: "url", widget: "string" }
+              - { label: "Label", name: "label", widget: "string" }
+
+          - label: "Homepage"
+            name: "home"
+            widget: "object"
+            fields:
+              - { label: "Hero Label", name: "heroLabel", widget: "string" }
+              - { label: "Hero Title", name: "heroTitle", widget: "string" }
+              - { label: "Hero Text", name: "heroText", widget: "text" }
+              - { label: "Hero Image", name: "heroImage", widget: "image" }
+              - { label: "Primary CTA Text", name: "heroCtaPrimary", widget: "string" }
+              - { label: "Primary CTA URL", name: "heroCtaPrimaryUrl", widget: "string" }
+              - { label: "Secondary CTA Text", name: "heroCtaSecondary", widget: "string" }
+              - { label: "Secondary CTA URL", name: "heroCtaSecondaryUrl", widget: "string" }
+              - { label: "Brand Bar Title", name: "brandBarTitle", widget: "string" }
+              - { label: "Vision Label", name: "visionLabel", widget: "string" }
+              - { label: "Vision Title", name: "visionTitle", widget: "string" }
+              - { label: "Vision Subtitle", name: "visionSubtitle", widget: "string" }
+              - { label: "Vision Body", name: "visionBody", widget: "text" }
+              - { label: "Vision Body 2", name: "visionBody2", widget: "text" }
+              - { label: "Vision Image", name: "visionImage", widget: "image" }
+              - { label: "Vision Quote", name: "visionQuote", widget: "text" }
+              - { label: "Spotlight Label", name: "spotlightLabel", widget: "string" }
+              - { label: "Spotlight Title", name: "spotlightTitle", widget: "string" }
+              - { label: "Spotlight Subtitle", name: "spotlightSubtitle", widget: "text" }
+              - { label: "Newsletter Label", name: "newsletterLabel", widget: "string" }
+              - { label: "Newsletter Title", name: "newsletterTitle", widget: "string" }
+              - { label: "Newsletter Subtitle", name: "newsletterSubtitle", widget: "text" }
+              - label: "Homepage Stats"
+                name: "stats"
+                widget: "list"
+                fields:
+                  - { label: "Value", name: "value", widget: "string" }
+                  - { label: "Label", name: "label", widget: "string" }
+              - label: "Spotlight Articles"
+                name: "spotlight"
+                widget: "list"
+                fields:
+                  - { label: "Tag", name: "tag", widget: "string" }
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Excerpt", name: "excerpt", widget: "text" }
+                  - { label: "Image", name: "image", widget: "image" }
+
+          - label: "Homepage Brands"
+            name: "brands"
+            widget: "list"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Name", name: "name", widget: "string" }
+              - { label: "Tagline", name: "tag", widget: "string" }
+              - { label: "Image", name: "image", widget: "image" }
+              - { label: "URL", name: "url", widget: "string" }
+
+          - label: "Our Company Page"
+            name: "company"
+            widget: "object"
+            fields:
+              - { label: "Page Label", name: "pageLabel", widget: "string" }
+              - { label: "Page Title", name: "pageTitle", widget: "string" }
+              - { label: "Page Subtitle", name: "pageSubtitle", widget: "text" }
+              - { label: "Lead Paragraph", name: "lead", widget: "text" }
+              - { label: "Story Label", name: "storyLabel", widget: "string" }
+              - { label: "Story Title", name: "storyTitle", widget: "string" }
+              - { label: "Story Body", name: "storyBody", widget: "text" }
+              - { label: "Story Body 2", name: "storyBody2", widget: "text" }
+              - { label: "Story Body 3", name: "storyBody3", widget: "text" }
+              - { label: "Story Image", name: "storyImage", widget: "image" }
+              - { label: "Values Label", name: "valuesLabel", widget: "string" }
+              - { label: "Values Title", name: "valuesTitle", widget: "string" }
+              - label: "Values"
+                name: "values"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+              - { label: "Business Label", name: "businessLabel", widget: "string" }
+              - { label: "Business Title", name: "businessTitle", widget: "string" }
+              - { label: "Business Body", name: "businessBody", widget: "text" }
+              - { label: "Business Body 2", name: "businessBody2", widget: "text" }
+              - { label: "Business CTA", name: "businessCta", widget: "string" }
+              - { label: "Business CTA URL", name: "businessCtaUrl", widget: "string" }
+              - { label: "Business Image", name: "businessImage", widget: "image" }
+
+          - label: "Our Brands Page"
+            name: "brandsPage"
+            widget: "object"
+            fields:
+              - { label: "Page Label", name: "pageLabel", widget: "string" }
+              - { label: "Page Title", name: "pageTitle", widget: "string" }
+              - { label: "Page Subtitle", name: "pageSubtitle", widget: "text" }
+              - { label: "Lead Paragraph", name: "lead", widget: "text" }
+              - { label: "Partner Label", name: "partnerLabel", widget: "string" }
+              - { label: "Partner Title", name: "partnerTitle", widget: "string" }
+              - { label: "Partner Subtitle", name: "partnerSubtitle", widget: "text" }
+              - { label: "Partner Why Title", name: "partnerWhyTitle", widget: "string" }
+              - label: "Partner Points"
+                name: "partnerPoints"
+                widget: "list"
+                field: { label: "Point", name: "point", widget: "string" }
+              - { label: "Partner CTA", name: "partnerCta", widget: "string" }
+              - { label: "Partner CTA URL", name: "partnerCtaUrl", widget: "string" }
+              - { label: "Partner Image", name: "partnerImage", widget: "image" }
+
+          - label: "Brand Subpage (World Balance)"
+            name: "brandSubpage"
+            widget: "object"
+            fields:
+              - { label: "Hero Logo Text", name: "heroLogo", widget: "string" }
+              - { label: "Hero Title", name: "heroTitle", widget: "string" }
+              - { label: "Hero Tagline", name: "heroTagline", widget: "text" }
+              - { label: "Hero Background", name: "heroBg", widget: "image" }
+              - { label: "About Label", name: "aboutLabel", widget: "string" }
+              - { label: "About Title", name: "aboutTitle", widget: "string" }
+              - { label: "About Body", name: "aboutBody", widget: "text" }
+              - { label: "About Body 2", name: "aboutBody2", widget: "text" }
+              - { label: "About Image", name: "aboutImage", widget: "image" }
+              - { label: "About CTA", name: "aboutCta", widget: "string" }
+              - { label: "About CTA URL", name: "aboutCtaUrl", widget: "string" }
+              - { label: "Products Label", name: "productsLabel", widget: "string" }
+              - { label: "Products Title", name: "productsTitle", widget: "string" }
+              - { label: "Products Subtitle", name: "productsSubtitle", widget: "text" }
+              - label: "Products"
+                name: "products"
+                widget: "list"
+                fields:
+                  - { label: "Name", name: "name", widget: "string" }
+                  - { label: "Category", name: "category", widget: "string" }
+                  - { label: "Image", name: "image", widget: "image" }
+              - { label: "Newsletter Label", name: "newsletterLabel", widget: "string" }
+              - { label: "Newsletter Title", name: "newsletterTitle", widget: "string" }
+              - { label: "Newsletter Subtitle", name: "newsletterSubtitle", widget: "text" }
+
+          - label: "Careers Page"
+            name: "careers"
+            widget: "object"
+            fields:
+              - { label: "Page Label", name: "pageLabel", widget: "string" }
+              - { label: "Page Title", name: "pageTitle", widget: "string" }
+              - { label: "Page Subtitle", name: "pageSubtitle", widget: "text" }
+              - { label: "Why Label", name: "whyLabel", widget: "string" }
+              - { label: "Why Title", name: "whyTitle", widget: "string" }
+              - { label: "Why Body", name: "whyBody", widget: "text" }
+              - { label: "Why Body 2", name: "whyBody2", widget: "text" }
+              - { label: "Why Image", name: "whyImage", widget: "image" }
+              - { label: "Why CTA", name: "whyCta", widget: "string" }
+              - { label: "Why CTA URL", name: "whyCtaUrl", widget: "string" }
+              - { label: "Openings Label", name: "openingsLabel", widget: "string" }
+              - { label: "Openings Title", name: "openingsTitle", widget: "string" }
+              - label: "Openings"
+                name: "openings"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Location", name: "location", widget: "string" }
+                  - { label: "Type", name: "type", widget: "string" }
+              - { label: "Benefits Label", name: "benefitsLabel", widget: "string" }
+              - { label: "Benefits Title", name: "benefitsTitle", widget: "string" }
+              - label: "Benefits"
+                name: "benefits"
+                widget: "list"
+                fields:
+                  - { label: "Title", name: "title", widget: "string" }
+                  - { label: "Description", name: "description", widget: "text" }
+
+          - label: "Contact Page"
+            name: "contact"
+            widget: "object"
+            fields:
+              - { label: "Page Label", name: "pageLabel", widget: "string" }
+              - { label: "Page Title", name: "pageTitle", widget: "string" }
+              - { label: "Page Subtitle", name: "pageSubtitle", widget: "text" }
+              - { label: "Company Name", name: "companyName", widget: "string" }
+              - { label: "Address", name: "address", widget: "string" }
+              - { label: "Phone", name: "phone", widget: "string" }
+              - { label: "Email", name: "email", widget: "string" }
+              - { label: "Office Hours", name: "hours", widget: "string" }
+              - { label: "Map URL", name: "mapUrl", widget: "string" }
+              - { label: "Form Title", name: "formTitle", widget: "string" }
+              - { label: "Form Subtitle", name: "formSubtitle", widget: "text" }
+              - { label: "Store Locator Label", name: "storeLocatorLabel", widget: "string" }
+              - { label: "Store Locator Title", name: "storeLocatorTitle", widget: "string" }
+              - { label: "Store Locator Subtitle", name: "storeLocatorSubtitle", widget: "text" }
+              - { label: "Store Locator Image", name: "storeLocatorImage", widget: "image" }
+              - { label: "Store Locator Info Title", name: "storeLocatorInfoTitle", widget: "string" }
+              - { label: "Store Locator Info Body", name: "storeLocatorInfoBody", widget: "text" }
+              - { label: "Store Locator Info Body 2", name: "storeLocatorInfoBody2", widget: "text" }
+              - { label: "Store Locator CTA", name: "storeLocatorCta", widget: "string" }

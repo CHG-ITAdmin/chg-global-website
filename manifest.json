@@ -1,0 +1,17 @@
+{
+  "name": "CHG Global Inc.",
+  "short_name": "CHG Global",
+  "description": "CHG Global Inc. - Making people, products, and lives better.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1b263b",
+  "theme_color": "#1b263b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect fill='%231b263b' width='192' height='192' rx='24'/%3E%3Ctext x='96' y='120' font-family='Arial' font-size='72' font-weight='bold' text-anchor='middle' fill='%23e0a22c'%3ECHG%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

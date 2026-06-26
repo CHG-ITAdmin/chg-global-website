@@ -1,0 +1,201 @@
+{
+  "site": {
+    "name": "CHG Global Inc.",
+    "tagline": "Making people, products, and lives better.",
+    "description": "CHG Global Inc. is a diversified Filipino company that owns and operates a portfolio of brands in footwear, fashion, and lifestyle retail.",
+    "logo": "images/logo.png",
+    "themeColor": "#1b263b",
+    "accentColor": "#e0a22c"
+  },
+  "navigation": [
+    { "label": "Home", "url": "index.html" },
+    { "label": "Our Company", "url": "our-company.html" },
+    { "label": "Our Brands", "url": "our-brands.html" },
+    { "label": "Careers", "url": "careers.html" },
+    { "label": "Contact", "url": "contact.html" }
+  ],
+  "home": {
+    "heroLabel": "Welcome to CHG Global Inc.",
+    "heroTitle": "We're here every step of the way.",
+    "heroText": "Whether it's your first step, first game, first bike ride, first job, or first family trip — CHG Global is committed to making people, products, and lives better.",
+    "heroCtaPrimary": "Explore Our Brands",
+    "heroCtaPrimaryUrl": "our-brands.html",
+    "heroCtaSecondary": "Our Story",
+    "heroCtaSecondaryUrl": "our-company.html",
+    "heroImage": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1920&q=80",
+    "brandBarTitle": "Explore Our Brands",
+    "visionLabel": "Who We Are",
+    "visionTitle": "Making people, products, and lives better.",
+    "visionSubtitle": "We believe business is about people first.",
+    "visionBody": "CHG Global Inc. is a diversified holding company built on brands that serve Filipinos across generations. From footwear and fashion to retail and lifestyle, our businesses are united by one purpose: creating meaningful products and experiences that improve everyday life.",
+    "visionBody2": "We partner with international businesses, support local communities, and invest in talent that shares our passion for growth and excellence.",
+    "visionImage": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80",
+    "visionQuote": "Our vision is to be one of the fastest-growing diversified companies and a leading player in every business we enter.",
+    "stats": [
+      { "value": "200+", "label": "Stores Nationwide" },
+      { "value": "11", "label": "Trusted Brands" },
+      { "value": "2,000+", "label": "Employees" }
+    ],
+    "spotlightLabel": "Spotlight On",
+    "spotlightTitle": "Stories, launches, and milestones",
+    "spotlightSubtitle": "Editorial-style updates from across the CHG Global family.",
+    "spotlight": [
+      {
+        "tag": "Brand Spotlight",
+        "title": "World Balance steps up its digital game",
+        "excerpt": "A fresh e-commerce experience designed for young, trendy consumers.",
+        "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "tag": "Expansion",
+        "title": "New concept stores open nationwide",
+        "excerpt": "Experience the latest CHG Global retail environments in key cities.",
+        "image": "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        "tag": "People",
+        "title": "Inside our people-first culture",
+        "excerpt": "How we attract, develop, and retain talent across 11 brands.",
+        "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80"
+      }
+    ],
+    "newsletterLabel": "Stay Connected",
+    "newsletterTitle": "Get the latest from CHG Global",
+    "newsletterSubtitle": "News, product drops, and partner updates delivered to your inbox."
+  },
+  "brandsPage": {
+    "pageLabel": "Our Brands",
+    "pageTitle": "A family of brands for every Filipino.",
+    "pageSubtitle": "From active lifestyle to everyday comfort, our portfolio is designed to serve customers at every stage of life.",
+    "lead": "Each brand under CHG Global has its own identity, audience, and promise — but all share our commitment to quality, accessibility, and customer delight.",
+    "partnerLabel": "Partner With Us",
+    "partnerTitle": "International partners welcome",
+    "partnerSubtitle": "We collaborate with global brands looking for a trusted local partner with deep retail expertise and nationwide reach.",
+    "partnerWhyTitle": "Why work with CHG Global?",
+    "partnerPoints": [
+      "Nationwide retail network of 200+ stores",
+      "Integrated e-commerce and digital marketing",
+      "Experienced teams in product, operations, and IT",
+      "Strong understanding of the Filipino consumer"
+    ],
+    "partnerCta": "Become a Partner",
+    "partnerCtaUrl": "contact.html",
+    "partnerImage": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80"
+  },
+  "brandSubpage": {
+    "heroLogo": "WB",
+    "heroTitle": "World Balance",
+    "heroTagline": "Active lifestyle footwear designed for every step of the Filipino journey.",
+    "heroBg": "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=1920&q=80",
+    "aboutLabel": "About the Brand",
+    "aboutTitle": "Built for movement. Made for life.",
+    "aboutBody": "World Balance is CHG Global's flagship active lifestyle brand, offering performance and lifestyle footwear for athletes, students, professionals, and families.",
+    "aboutBody2": "With a focus on comfort, durability, and modern design, World Balance continues to evolve — blending global trends with local relevance.",
+    "aboutImage": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+    "aboutCta": "Visit World Balance",
+    "aboutCtaUrl": "https://worldbalance.com.ph",
+    "productsLabel": "Featured Products",
+    "productsTitle": "This season's highlights",
+    "productsSubtitle": "A curated look at the latest World Balance drops. (E-commerce integration ready.)",
+    "products": [
+      { "name": "Enduro Runner", "category": "Men's running", "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=80" },
+      { "name": "Street Flex", "category": "Lifestyle sneaker", "image": "https://images.unsplash.com/photo-1516478177764-9fe5bd7e9717?auto=format&fit=crop&w=400&q=80" },
+      { "name": "Train Pro", "category": "Women's training", "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=400&q=80" },
+      { "name": "Comfy Walk", "category": "Casual everyday", "image": "https://images.unsplash.com/photo-1460353581641-37baddab0fa2?auto=format&fit=crop&w=400&q=80" }
+    ],
+    "newsletterLabel": "World Balance Updates",
+    "newsletterTitle": "Be the first to know",
+    "newsletterSubtitle": "New drops, sales, and exclusive offers from World Balance."
+  },
+  "company": {
+    "pageLabel": "Our Company",
+    "pageTitle": "Built on heritage. Driven by people.",
+    "pageSubtitle": "CHG Global Inc. is a diversified Filipino company that owns and operates a portfolio of brands in footwear, fashion, and lifestyle retail.",
+    "lead": "From our first store to over 200 locations nationwide, we have grown by staying close to our customers, our partners, and our mission: making people, products, and lives better.",
+    "storyLabel": "Our Story",
+    "storyTitle": "A legacy of trust and growth",
+    "storyBody": "CHG Global Inc. began with a simple belief: that great products, sold with care, can improve everyday life. Over the years, that belief has guided us from a single retail concept into a diversified family of brands trusted by millions of Filipinos.",
+    "storyBody2": "Today, we operate across multiple categories and channels — from physical stores to e-commerce platforms — always with the customer at the center of every decision.",
+    "storyBody3": "Our headquarters in Caloocan City houses teams in marketing, design, operations, IT, finance, and human resources, all working together to build businesses that last.",
+    "storyImage": "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80",
+    "valuesLabel": "What We Stand For",
+    "valuesTitle": "Our core values",
+    "values": [
+      { "title": "People First", "description": "We invest in our employees, partners, and communities because we believe success is shared." },
+      { "title": "Product Excellence", "description": "We design and source products that deliver real value — durable, stylish, and accessible." },
+      { "title": "Continuous Growth", "description": "We embrace change, explore new markets, and challenge ourselves to improve every day." }
+    ],
+    "businessLabel": "Our Business",
+    "businessTitle": "What we do",
+    "businessBody": "Our operating companies span a wide range of consumer categories. We design, manufacture, import, distribute, and retail products through our own stores, partner stores, and e-commerce platforms.",
+    "businessBody2": "We also work with international business partners who are looking for a trusted local partner with deep retail expertise and nationwide distribution.",
+    "businessCta": "See Our Brands",
+    "businessCtaUrl": "our-brands.html",
+    "businessImage": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80"
+  },
+  "careers": {
+    "pageLabel": "Careers",
+    "pageTitle": "Grow with us.",
+    "pageSubtitle": "Be part of a team that values initiative, creativity, and the desire to make things better.",
+    "whyLabel": "Why Join CHG?",
+    "whyTitle": "Your next chapter starts here.",
+    "whyBody": "We are always looking for people who bring energy, curiosity, and a commitment to excellence. Across our 11 brands and 200+ stores, we offer career paths in retail, design, marketing, operations, IT, finance, and more.",
+    "whyBody2": "At CHG Global, you'll find a culture that rewards initiative, supports learning, and celebrates the everyday wins that make a business great.",
+    "whyImage": "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80",
+    "whyCta": "View Openings",
+    "whyCtaUrl": "#openings",
+    "openingsLabel": "Open Positions",
+    "openingsTitle": "Current opportunities",
+    "openings": [
+      { "title": "Marketing Manager", "location": "Caloocan City", "type": "Full-time" },
+      { "title": "E-commerce Specialist", "location": "Caloocan City", "type": "Full-time" },
+      { "title": "Retail Operations Supervisor", "location": "Metro Manila", "type": "Full-time" },
+      { "title": "Graphic Designer", "location": "Caloocan City", "type": "Full-time" },
+      { "title": "Store Supervisor", "location": "Nationwide", "type": "Full-time" }
+    ],
+    "benefitsLabel": "Benefits",
+    "benefitsTitle": "What we offer",
+    "benefits": [
+      { "title": "Learning & Development", "description": "Training programs, mentorship, and clear career progression paths across brands." },
+      { "title": "Health & Wellness", "description": "Comprehensive health benefits and employee wellness initiatives." },
+      { "title": "Brand Perks", "description": "Employee discounts and early access to new products across our brand portfolio." }
+    ]
+  },
+  "contact": {
+    "pageLabel": "Contact Us",
+    "pageTitle": "Get in touch with us.",
+    "pageSubtitle": "We'd love to hear from you. Reach out for partnerships, media inquiries, customer support, or career opportunities.",
+    "companyName": "CHG Global Inc. Head Office",
+    "address": "19 V. Mapa St., Caloocan City, Philippines",
+    "phone": "(02) 363 1990",
+    "email": "info@chgglobal.com.ph",
+    "hours": "Mon - Fri, 9:00 AM - 5:00 PM",
+    "mapUrl": "#",
+    "formTitle": "Send us a message",
+    "formSubtitle": "Fill out the form below and we'll get back to you as soon as possible.",
+    "storeLocatorLabel": "Find a Store",
+    "storeLocatorTitle": "Visit us nationwide",
+    "storeLocatorSubtitle": "With over 200 stores across the Philippines, there's a CHG Global brand near you.",
+    "storeLocatorImage": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=900&q=80",
+    "storeLocatorInfoTitle": "Store locator coming soon",
+    "storeLocatorInfoBody": "We are integrating a store locator tool that will let you find the nearest World Balance, Easy Soft, East Rock, and Popcorn General Store locations.",
+    "storeLocatorInfoBody2": "In the meantime, contact our customer support team or follow your favorite brand on social media for store updates.",
+    "storeLocatorCta": "Email Customer Support"
+  },
+  "brands": [
+    { "id": "world-balance", "name": "World Balance", "tag": "Active lifestyle", "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80", "url": "brand-subpage.html" },
+    { "id": "easy-soft", "name": "Easy Soft", "tag": "Everyday comfort", "image": "https://images.unsplash.com/photo-1516478177764-9fe5bd7e9717?auto=format&fit=crop&w=600&q=80", "url": "#" },
+    { "id": "east-rock", "name": "East Rock", "tag": "Outdoor ready", "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=600&q=80", "url": "#" },
+    { "id": "popcorn", "name": "Popcorn General Store", "tag": "Lifestyle retail", "image": "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=600&q=80", "url": "#" },
+    { "id": "more", "name": "More Brands", "tag": "Discover all 11", "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=600&q=80", "url": "our-brands.html" }
+  ],
+  "social": [
+    { "name": "Facebook", "url": "#", "label": "FB" },
+    { "name": "Instagram", "url": "#", "label": "IG" },
+    { "name": "LinkedIn", "url": "#", "label": "LI" }
+  ],
+  "footer": {
+    "description": "CHG Global Inc. is a diversified company dedicated to making people, products, and lives better through trusted brands and thoughtful retail experiences.",
+    "copyright": "© 2026 CHG Global Inc. All rights reserved."
+  }
+}
